@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d18"><meta name="description" content="Krikbuzz Live — Every ball. Every fan. Every moment.">
+  <title>Krikbuzz Live — Live Cricket Centre</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">K</span><span>KRIK<span class="lime">BUZZ</span><small>LIVE CRICKET CENTRE</small></span></a>
+  <nav><a class="active" href="#match">Live match</a><a href="#predictions">Predictions</a><a href="#community">Community</a></nav>
+  <div class="account" id="account"><button class="btn ghost" id="loginOpen">Log in</button><button class="btn primary" id="signupOpen">Sign up</button></div>
+</header>
+<main>
+  <section class="hero">
+    <div><div class="eyebrow"><span class="pulse"></span> THE GAME IS ALWAYS ON</div><h1>Every ball.<br><span class="gradient">Every moment.</span></h1><p>Follow the action, call the next over and experience cricket with AI-powered insights.</p><a class="btn primary" href="#match">Watch demo match <span>↗</span></a></div>
+    <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="ball">●</div><div class="hero-score"><span>LIVE MATCH</span><strong>IND <b id="heroScore">0/0</b></strong><small id="heroOvers">0.0 OVERS</small></div><div class="stadium">K</div></div>
+  </section>
+  <section id="match" class="section">
+    <div class="section-head"><div><div class="eyebrow">MATCH CENTRE</div><h2>Live action</h2></div><span class="live-pill"><i></i> LIVE DEMO</span></div>
+    <div class="score-card">
+      <div class="match-meta"><span>KRIKBUZZ LIVE DEMO SERIES</span><span>KRikbuzz Arena · T20</span></div>
+      <div class="teams"><div class="team"><div class="flag india">IND</div><div><strong>India</strong><small>Batting</small></div></div><div class="score"><strong id="score">0/0</strong><span id="overs">0.0 OVERS</span></div><div class="team right"><div><strong>Australia</strong><small>Bowling</small></div><div class="flag aus">AUS</div></div></div>
+      <div class="score-stats"><div><small>RUN RATE</small><strong id="rr">0.00</strong></div><div><small>INNINGS</small><strong id="innings">1</strong></div><div><small>LAST BALL</small><strong id="lastBall">—</strong></div><div><small>SEQUENCE</small><strong id="seq">0</strong></div></div>
+      <div class="recent"><span>RECENT BALLS</span><div id="recentBalls"><em>Waiting for first delivery…</em></div></div>
+    </div>
+    <div class="grid two">
+      <article class="panel"><div class="panel-title"><h3>Ball-by-ball</h3><span class="muted" id="connection">Connecting…</span></div><div id="feed" class="feed"><div class="empty">The live feed will appear here.</div></div></article>
+      <article class="panel"><div class="panel-title"><h3>Ask the match <span class="ai-tag">AI</span></h3><span class="muted">Grounded in match data</span></div><p class="muted">Ask a question about the current innings.</p><div class="suggestions"><button>What's the current score?</button><button>Who is the top scorer?</button><button>What is the run rate?</button></div><form id="askForm" class="ask-form"><input id="question" placeholder="Ask anything about this match…" required><button class="send">➤</button></form><div id="answer" class="answer">Your answer will appear here.</div></article>
+    </div>
+  </section>
+  <section id="predictions" class="section">
+    <div class="section-head"><div><div class="eyebrow">MAKE YOUR CALL</div><h2>Predict the over</h2></div><span class="muted">Earn up to 10 points</span></div>
+    <div class="grid two">
+      <article class="panel"><h3>How many runs in the next over?</h3><p class="muted">Sign in to lock one prediction before the over begins.</p><div class="buckets"><button data-bucket="0-5"><strong>0–5</strong><small>Runs</small></button><button data-bucket="6-10"><strong>6–10</strong><small>Runs</small></button><button data-bucket="11+"><strong>11+</strong><small>Runs</small></button></div><button class="btn primary full" id="predictBtn">Lock prediction</button><div id="predictionStatus" class="muted status">Choose a run bucket.</div><small class="rules">Correct: 10 pts · Adjacent: 3 pts · Otherwise: 0 pts</small></article>
+      <article class="panel"><div class="panel-title"><h3>Fan leaderboard</h3><span class="ai-tag">LIVE RANK</span></div><div id="leaderboard" class="leaderboard"><div class="empty">No predictions scored yet.</div></div></article>
+    </div>
+  </section>
+  <section id="community" class="section">
+    <div class="section-head"><div><div class="eyebrow">FAN ZONE</div><h2>Match day conversation</h2></div><span class="muted">Keep it respectful</span></div>
+    <article class="panel chat-panel"><div id="chatMessages" class="chat-messages"><div class="empty">Sign in to join the conversation.</div></div><form id="chatForm" class="chat-form"><input id="chatText" maxlength="400" placeholder="Share your match thoughts…" required><button class="btn primary">Send</button></form><small class="muted">Maximum 5 messages every 10 seconds. Messages are moderated.</small></article>
+  </section>
+</main>
+<footer><div class="brand"><span class="brand-mark">K</span><span>KRIK<span class="lime">BUZZ</span><small>EVERY BALL. EVERY FAN.</small></span></div><span>Built for fans who live every delivery. <b>© Krikbuzz Live</b></span></footer>
+<div class="modal hidden" id="authModal"><form class="modal-card" id="authForm"><button type="button" class="close" id="closeModal">×</button><div class="eyebrow" id="authEyebrow">WELCOME BACK</div><h2 id="authTitle">Log in</h2><label id="nameWrap" class="hidden">Name<input id="authName" autocomplete="name"></label><label>Email<input id="authEmail" type="email" required autocomplete="email"></label><label>Password<input id="authPassword" type="password" minlength="8" required autocomplete="current-password"></label><button class="btn primary full" id="authSubmit">Continue</button><p class="muted" id="authError"></p><small class="muted">Demo admin is configured in the README. Change its password before deployment.</small></form></div>
+<script src="/app.js"></script>
+</body></html>

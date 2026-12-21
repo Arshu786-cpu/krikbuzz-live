@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Krikbuzz Live 🏏
 
 AI-powered, real-time cricket match centre with live scoring, ball-by-ball feed, predictions, leaderboard, fan chat and Ask the Match.
@@ -82,3 +83,7 @@ This is a runnable MVP foundation, not a load-tested production deployment. Befo
 - Add real cricket data provider integration.
 - Add Redis Pub/Sub or Streams for horizontal scaling.
 - Add PWA/offline scorecard and wicket notifications.
+=======
+# krikbuzz-live
+AI-powered live cricket platform with real-time scores, smart commentary, predictions, and fan engagement.
+>>>>>>> 158e1c4c972c98e5051e806a77bb2f62c819dc4c
